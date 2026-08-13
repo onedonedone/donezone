@@ -40,10 +40,10 @@
         "terminal.integrated.persistentSessionReviveProcess": "never",
         "terminal.integrated.profiles.linux": {
             "custom bash": {
-                "args": ["--init-file", "${workspaceFolder:donezone}/.bashrc"],
+                "args": ["shell"],
                 "env": { "ZONE": "${workspaceFolder:donezone}" },
                 "icon": "terminal-bash",
-                "path": "/usr/bin/bash",
+                "path": "${workspaceFolder:donezone}/.local/bin/zone",
             },
         },
         "terminal.integrated.rightClickBehavior": "nothing",

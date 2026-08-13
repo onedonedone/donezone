@@ -1,4 +1,11 @@
 *
 !/.bashrc
 !/.gitignore
+!/.local/
+!/.local/bin/
+!/.local/bin/zone
+!/.local/bin/zone.sh
+!/.local/lib/
+!/.local/lib/zone/
+!/.local/lib/zone/**
 !/zone.code-workspace
